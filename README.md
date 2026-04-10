@@ -8,9 +8,9 @@ This project benchmarks core MPI collective operations:
 - MPI_Allreduce
 
 ## Goal
-Analyze latency and bandwidth behavior across different message sizes.
+Analyze latency and bandwidth behavior across different message sizes and processes
 
 ## Notes
-- 4 processes
+- 2, 4, 8 processes
 - Multiple message sizes
 - Averaged over multiple runs
